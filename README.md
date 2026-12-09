@@ -28,8 +28,11 @@ EE-Shushi-Exam-Notes/
 ├── md/                     # Markdown 整理版（统一数字编号与目录，兼容 wolai / Notion / Obsidian）
 │   ├── assets/             # 按科目分类的电路图、相量图、几何示意图等配图
 │   └── *.md
-└── pdf/                    # 由 Markdown + KaTeX 渲染生成的 A4 高清排版 PDF
-    └── *.pdf
+├── pdf/                    # 由 Markdown + KaTeX 渲染生成的 A4 高清排版 PDF
+│   └── *.pdf
+└── 未整理/                 # 原始手写扫描 PDF 与平板零散笔记原档（共 20 份）
+    ├── 杂项/               # 平板二刷错题、名词解释、考前速记等原档（13 份）
+    └── *.pdf               # 各科手写扫描原档与模拟集成电路设计原档（7 份）
 ```
 
 ---
